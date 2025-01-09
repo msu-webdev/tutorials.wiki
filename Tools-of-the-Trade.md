@@ -5,7 +5,7 @@ The tools we use to create are important. Some tools are standardized: browsers,
 Most web development projects are _written_. Unlike WYSIWYG editors like Wix, Webflow, and Wordpress—where you are manipulating objects within an interface—projects on X49 are almost always completed by writing markup and code in a text editor. Now, you could use any piece of software that can save a plaintext file to create a website—TextEdit and Emacs may be two you're familiar with. You want to avoid software that doesn't save in plaintext format—Word, Pages, and Notes are typically not the best choice for software development.
 
 ### Visual Studio Code (VS Code)
-
+![](https://github.com/msu-webdev/docs/blob/main/images/vs-code.png)
 VS Code is the text editor of choice for this book because of it's cross-platofrm compatability (it works the same on Mac, Windows, and Linux), large community development support, and a wide array of online resources should you get stuck. It can also run in the cloud as part of a large IDE (Integrated Development Environment) like GitHub Codespaces (covered below). VS Code will give you features like code and markup completion (when you start to type an HTML tag or JavaScript function, the editor will auto-complete your text), Git integration, and a built-in terminal for running commands (advanced).
 
 ### Codespaces
@@ -19,11 +19,11 @@ Source code management (SCM) software makes it easier to work on code as a team 
 Git is the most widely-used SCM in web development. You are very likely to encounter Git being used on most projects you'll work on professionally. It's important to understand the basics or integrating Git into your workflow and using the basic features in your day-to-day work.
 
 ### GitHub
-<Image src={gh} width="1000" alt="Please excuse our mess."/>
+![](https://github.com/msu-webdev/docs/blob/main/images/github.png)
 GitHub is a web application built on top of Git that offers a graphical interface for viewing your repositories and projects, along with social features that make collaborating with open source projects easier (and more fun). Most of the everyday features you'll use in Git (clone, push, pull, etc) are available via GitHub. You can use the GitHub interface to create new repositories, create and modify files, commit code, and actively develop your project using Codespaces.
 
 ## Netlify
-<Image src={netlify} width="1000" alt="Please excuse our mess."/>
+![](https://github.com/msu-webdev/docs/blob/main/images/netlify.png)
 At its basic level, Netlify is a web hosting platform. What makes it interesting and especially useful for this book is its ability to continuously deploy code you push to GitHub. To start, we'll only be using the static site deployment feature (basically, easy hosting for HTML files)—but as you progress past this book and into professional environments, you'll find Netlify a powerful tool for more robust JavaScript and Single Page Application deployment. We'll dig more into Netlify's features in future lessons. **Tip: use the "Sign up with GitHub" feature to use GitHub to log in to Netlify—this will also link the account to make deployments easier in the future.**
 
 ## Figma
