@@ -20,6 +20,11 @@ GitHub is a web application built on top of Git that offers a graphical interfac
 4. Make suer your repository is set to "public" and you initialize the repo with a README file.
 5. Click "Create Repository" to finalize the process.
 
+## Create a new Codespaces instance
+1. From the newly created repository page, click the green "Code" dropdown button.
+2. In the dropdown, you'll see two tabs: "Local" and "Codespaces." Click the "Codespaces" tab and then click the green "Create Codespaces on master" button." Note: depending on when you created your Github account and your current settings, your default branch could be main or master. The button language will change based on what you have set for your default branch.
+3. This action should open a new tab that will launch a browser instance of Codespaces (it will look exactly like VS Code).
+
 ## Text Editors
 
 Most web development projects are _written_. Unlike WYSIWYG editors like Wix, Webflow, and Wordpress—where you are manipulating objects within an interface—projects on X49 are almost always completed by writing markup and code in a text editor. Now, you could use any piece of software that can save a plaintext file to create a website—TextEdit and Emacs may be two you're familiar with. You want to avoid software that doesn't save in plaintext format—Word, Pages, and Notes are typically not the best choice for software development.
