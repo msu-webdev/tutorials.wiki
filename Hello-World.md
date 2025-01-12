@@ -14,6 +14,11 @@ Source code management (SCM) software makes it easier to work on code as a team 
 GitHub is a web application built on top of Git that offers a graphical interface for viewing your repositories and projects, along with social features that make collaborating with open source projects easier (and more fun). Most of the everyday features you'll use in Git (clone, push, pull, etc) are available via GitHub. You can use the GitHub interface to create new repositories, create and modify files, commit code, and actively develop your project using Codespaces.
 
 ## Create a new Github repository
+1. Log in to your Github account.
+2. In the left sidebar of your Dashboard, click the green "New" button to create a new repository in your account.
+3. Give your repository a name and description.
+4. Make suer your repository is set to "public" and you initialize the repo with a README file.
+5. Click "Create Repository" to finalize the process.
 
 ## Text Editors
 
