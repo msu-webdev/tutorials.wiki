@@ -29,8 +29,9 @@ GitHub is a web application built on top of Git that offers a graphical interfac
 Now that we have our repository and Codespaces instance created, it's time to add our first HTML file to our project. We'll also let Git know about this new file, so it can begin tracking the changes. _In this section we're going to use Codespaces right in the browser, but later you'll learn how to use your local VS Code environment to connect to a Codespaces instance._
 1. Right click in the file browser within Codespaces and select "New File."
 2. Name the new file `index.html`.
-3. Copy the following HTML code into the main Codespaces window:
-`<!DOCTYPE html>
+3. Copy the following HTML code into the main Codespaces window and save your file:
+```html
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -40,8 +41,10 @@ Now that we have our repository and Codespaces instance created, it's time to ad
 <body>
     <h1>Hello, World!</h1>
 </body>
-</html>`
-
+</html>
+```
+4. Now that we have our basic HTML ready to go, it's time to commit and push our code to Github. This will create a new "snapshot" of our project and sync the Codespaces instance with Github. In the left sidebar of Codespaces, find and click the "Source Control" icon (it should have a blue "1" to indicate there has been one change to the project.
+5.
 ## Text Editors
 
 Most web development projects are _written_. Unlike WYSIWYG editors like Wix, Webflow, and Wordpress—where you are manipulating objects within an interface—projects on X49 are almost always completed by writing markup and code in a text editor. Now, you could use any piece of software that can save a plaintext file to create a website—TextEdit and Emacs may be two you're familiar with. You want to avoid software that doesn't save in plaintext format—Word, Pages, and Notes are typically not the best choice for software development.
