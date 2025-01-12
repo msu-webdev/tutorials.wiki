@@ -26,7 +26,21 @@ GitHub is a web application built on top of Git that offers a graphical interfac
 3. This action should open a new tab that will launch a browser instance of Codespaces (it will look exactly like VS Code).
 
 ## Add, Edit, Commit, and Push
-Now that we have our repository and Codespaces instance created, it's time to add our first HTML file to our project. We'll also let Git know about this new file, so it can begin tracking the changes.
+Now that we have our repository and Codespaces instance created, it's time to add our first HTML file to our project. We'll also let Git know about this new file, so it can begin tracking the changes. _In this section we're going to use Codespaces right in the browser, but later you'll learn how to use your local VS Code environment to connect to a Codespaces instance._
+1. Right click in the file browser within Codespaces and select "New File."
+2. Name the new file `index.html`.
+3. Copy the following HTML code into the main Codespaces window:
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello, World!</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+</body>
+</html>`
 
 ## Text Editors
 
