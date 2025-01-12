@@ -1,3 +1,4 @@
+# Introduction
 The tools we use to create are important. Some tools are standardized: browsers, computer languages, internet protocols. Other tools some are highly personal and customizable: IDEs and text editors, operating systems and computers, input devices. One great equalizer in modern web development is that the best professional tools are all open source and available for free or at minimal cost.
 
 ## Text Editors
