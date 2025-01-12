@@ -44,7 +44,8 @@ Now that we have our repository and Codespaces instance created, it's time to ad
 </html>
 ```
 4. Now that we have our basic HTML ready to go, it's time to commit and push our code to Github. This will create a new "snapshot" of our project and sync the Codespaces instance with Github. In the left sidebar of Codespaces, find and click the "Source Control" icon (it should have a blue "1" to indicate there has been one change to the project.
-5.
+5. Click the + icon next to the index.html line under the "Changes" dropdown within the Source Control tab. This will add or "stage" your changes for commit.
+6. Every commit must contain a message that describes the changes made to the project. Add a small message to the messages field, and then click the green "Commit" button.
 ## Text Editors
 
 Most web development projects are _written_. Unlike WYSIWYG editors like Wix, Webflow, and Wordpress—where you are manipulating objects within an interface—projects on X49 are almost always completed by writing markup and code in a text editor. Now, you could use any piece of software that can save a plaintext file to create a website—TextEdit and Emacs may be two you're familiar with. You want to avoid software that doesn't save in plaintext format—Word, Pages, and Notes are typically not the best choice for software development.
