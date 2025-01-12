@@ -1,5 +1,19 @@
 # Introduction
-The tools we use to create are important. Some tools are standardized: browsers, computer languages, internet protocols. Other tools some are highly personal and customizable: IDEs and text editors, operating systems and computers, input devices. One great equalizer in modern web development is that the best professional tools are all open source and available for free or at minimal cost.
+In this tutorial we're going to create a basic webpage in HTML and publish it to the Internet using a typical workflow you'd find in a professional setting.
+
+![](https://github.com/msu-webdev/docs/blob/main/images/vs-code.png)
+
+## Prerequisites
+1. Github account
+2. Netlify account
+3. A local installation of Visual Studio Code
+
+# Github and Codespaces
+Source code management (SCM) software makes it easier to work on code as a team and version/deploy your software in an organized way. SCM tools like Git keep track of individual changes to files and manage the merging of code when multiple developers are working on the same file. Managing code changes with Git can serve as an automated backup for your websites and help keep your side projects organized (you can even use Git for non-code projects like books, documentation, and "digital gardening").
+
+GitHub is a web application built on top of Git that offers a graphical interface for viewing your repositories and projects, along with social features that make collaborating with open source projects easier (and more fun). Most of the everyday features you'll use in Git (clone, push, pull, etc) are available via GitHub. You can use the GitHub interface to create new repositories, create and modify files, commit code, and actively develop your project using Codespaces.
+
+## Create a new Github repository
 
 ## Text Editors
 
