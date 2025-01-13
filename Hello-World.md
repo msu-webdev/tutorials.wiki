@@ -4,9 +4,9 @@ In this tutorial we're going to create a basic webpage in HTML and publish it to
 ![](https://github.com/msu-webdev/docs/blob/main/images/vs-code.png)
 
 ## Prerequisites
-1. Github account
-2. Netlify account
-3. A local installation of Visual Studio Code
+1. [Github](https://github.com) account
+2. [Netlify](https://netlify.com) account
+3. A local installation of [Visual Studio Code](https://code.visualstudio.com)
 
 # Github and Codespaces
 Source code management (SCM) software makes it easier to work on code as a team and version/deploy your software in an organized way. SCM tools like Git keep track of individual changes to files and manage the merging of code when multiple developers are working on the same file. Managing code changes with Git can serve as an automated backup for your websites and help keep your side projects organized (you can even use Git for non-code projects like books, documentation, and "digital gardening").
@@ -25,10 +25,25 @@ GitHub is a web application built on top of Git that offers a graphical interfac
 
 <img alt="new repo" src="https://github.com/msu-webdev/docs/blob/main/images/new-repo.png" width="600" />
 
+6. If everything worked, you should be taken to the landing page for your new repository.
+
+<img alt="new repo" src="https://github.com/msu-webdev/docs/blob/main/images/hello-repo.png" />
+
 ## Create a new Codespaces instance
-1. From the newly created repository page, click the green "Code" dropdown button.
-2. In the dropdown, you'll see two tabs: "Local" and "Codespaces." Click the "Codespaces" tab and then click the green "Create Codespaces on master" button." Note: depending on when you created your Github account and your current settings, your default branch could be main or master. The button language will change based on what you have set for your default branch.
+
+Now that we have a new Git repo set up, we can use the Codespaces feature to automatically create a cloud development environment for our project. Because this is a simple static website, no additional Codespaces configuration is required.
+
+1. From the newly created repository page, click the **Code** dropdown button.
+
+![](https://github.com/msu-webdev/docs/blob/main/images/code-button.png)
+
+2. In the dropdown, you'll see two tabs: "Local" and "Codespaces." Click the "Codespaces" tab and then click the green "Create Codespaces on master" button." _Note: depending on when you created your Github account and your current settings, your default branch could be main or master. The button language will change based on what you have set for your default branch._
+
+<img alt="new repo" src="https://github.com/msu-webdev/docs/blob/main/images/new-codespaces-github.png" width="600" />
+
 3. This action should open a new tab that will launch a browser instance of Codespaces (it will look exactly like VS Code).
+
+<img alt="new repo" src="https://github.com/msu-webdev/docs/blob/main/images/new-codespaces.png" width="600" />
 
 ## Add, Edit, Commit, and Push
 Now that we have our repository and Codespaces instance created, it's time to add our first HTML file to our project. We'll also let Git know about this new file, so it can begin tracking the changes. _In this section we're going to use Codespaces right in the browser, but later you'll learn how to use your local VS Code environment to connect to a Codespaces instance._
