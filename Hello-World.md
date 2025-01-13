@@ -80,19 +80,25 @@ Now that we have our repository and Codespaces instance created, it's time to ad
 
 7. If your commit was successful, you should see an option to "Sync changes." Press this button to "push" your code to Github and complete the Git commit cycle. You can check to make sure your updates synced but navigating back to the repository landing page. You should see your index file, along with the commit message you just wrote in the previous step.
 
-# Deploy Hello World to the web using Netlify
+# Netlify
 
-Now that we've got our basic HTML page built, we need to publish it to the web so other people can see it. This tutorial uses Netlify, but you could use any static site hosting platform with Git integration (e.g. Cloudflare Pages, Vercel, etc).
+At its basic level, Netlify is a web hosting platform. What makes it interesting and especially useful for this book is its ability to continuously deploy code you push to GitHub. To start, we'll only be using the static site deployment feature (basically, easy hosting for HTML files)—but as you progress past this book and into professional environments, you'll find Netlify a powerful tool for more robust JavaScript and Single Page Application deployment. We'll dig more into Netlify's features in future tutorials.
 
 ![](https://github.com/msu-webdev/docs/blob/main/images/netlify.png)
 
-At its basic level, Netlify is a web hosting platform. What makes it interesting and especially useful for this book is its ability to continuously deploy code you push to GitHub. To start, we'll only be using the static site deployment feature (basically, easy hosting for HTML files)—but as you progress past this book and into professional environments, you'll find Netlify a powerful tool for more robust JavaScript and Single Page Application deployment. We'll dig more into Netlify's features in future tutorials.
+## Deploying Static Websites with Netlify and Github
+
+Now that we've got our basic HTML page built, we need to publish it to the web so other people can see it. This tutorial uses Netlify, but you could use any static site hosting platform with Git integration (e.g. Cloudflare Pages, Vercel, etc).
 
 > [!TIP]
 > Use the "Sign up with GitHub" feature to use GitHub to log in to Netlify—this will also link the account to make deployments easier in the future.
 
 1. Create an account and sign in to Netlify using your Github credentials.
 2. Click the green **Add new site** dropdown and select _Import and existing project._
+3. On the next page, select Github as your provider
+
+![](https://github.com/msu-webdev/docs/blob/main/images/netlify-select-provider.png)
+
 
 
 ## Text Editors
