@@ -1,7 +1,7 @@
 # Introduction
 In this tutorial we're going to create a basic webpage in HTML and publish it to the Internet using a typical workflow you'd find in a professional setting.
 
-![](https://github.com/msu-webdev/docs/blob/main/images/final-design.png)
+![](https://github.com/msu-webdev/docs/blob/main/images/final-design.jpg)
 
 ## Prerequisites
 1. [Github](https://github.com) account
