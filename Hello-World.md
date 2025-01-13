@@ -95,16 +95,25 @@ Now that we've got our basic HTML page built, we need to publish it to the web s
 
 1. Create an account and sign in to Netlify using your Github credentials.
 2. Click the green **Add new site** dropdown and select _Import and existing project._
-3. On the next page, select Github as your provider
+3. On the next page, select Github as your provider (you may need to give Netlify permission to access your repos the first time you set this up).
 
 ![](https://github.com/msu-webdev/docs/blob/main/images/netlify-select-provider.png)
 
+4. Once connected to Github, Netlify will show you a list of available repositories that you can deploy/publish. Find the hello-world project you started and select the repository from the list.
 
+![](https://github.com/msu-webdev/docs/blob/main/images/netlify-select-repo.png)
 
-## Text Editors
+5. On the next page, Netlify will give you options for configuring your site. We don't need to add or change anything here, so you can verify you selected the right Github repo and click **Deploy**.
 
-Most web development projects are _written_. Unlike WYSIWYG editors like Wix, Webflow, and Wordpress—where you are manipulating objects within an interface—projects on X49 are almost always completed by writing markup and code in a text editor. Now, you could use any piece of software that can save a plaintext file to create a website—TextEdit and Emacs may be two you're familiar with. You want to avoid software that doesn't save in plaintext format—Word, Pages, and Notes are typically not the best choice for software development.
+![](https://github.com/msu-webdev/docs/blob/main/images/netlify-configure.png)
 
-### Visual Studio Code (VS Code)
-![](https://github.com/msu-webdev/docs/blob/main/images/vs-code.png)
-VS Code is the text editor of choice for this book because of it's cross-platofrm compatability (it works the same on Mac, Windows, and Linux), large community development support, and a wide array of online resources should you get stuck. It can also run in the cloud as part of a large IDE (Integrated Development Environment) like GitHub Codespaces (covered below). VS Code will give you features like code and markup completion (when you start to type an HTML tag or JavaScript function, the editor will auto-complete your text), Git integration, and a built-in terminal for running commands (advanced).
+6. Once you click Deploy, you'll be taken to the site detail page where you can check the progress of the deployment. Depending on the server load, this could take a few seconds to a few minutes to complete. You'll know it's ready when you can click on the deployed link provided by Netlify.
+
+![](https://github.com/msu-webdev/docs/blob/main/images/netlify-in-progress.png)
+
+7. When Netlify completes the deployment, you should be able to view your Hello World site at the provided public URL.
+
+![](https://github.com/msu-webdev/docs/blob/main/images/hw-final.png)
+
+> [!IMPORTANT]
+> Now that your site is synced with Netlify, it will automatically deploy when you push to Github (clicking the **Sync changes** button). This is called a _continuous deployment_ system, and is one part of a professional setup that aims to automate deploy and update processes.
