@@ -34,16 +34,16 @@ GitHub is a web application built on top of Git that offers a graphical interfac
 Now that we have a new Git repo set up, we can use the Codespaces feature to automatically create a cloud development environment for our project. Because this is a simple static website, no additional Codespaces configuration is required.
 
 1. From the newly created repository page, click the **Code** dropdown button.
+2. In the dropdown, you'll see two tabs: _Local_ and _Codespaces_. Click the _Codespaces_ tab and then click the green **Create Codespaces on master** button.
 
-![](https://github.com/msu-webdev/docs/blob/main/images/code-button.png)
-
-2. In the dropdown, you'll see two tabs: "Local" and "Codespaces." Click the "Codespaces" tab and then click the green "Create Codespaces on master" button." _Note: depending on when you created your Github account and your current settings, your default branch could be main or master. The button language will change based on what you have set for your default branch._
+> [!NOTE]
+> Depending on when you created your Github account and your current settings, your default branch could be main or master. The button language will change based on what you have set for your default branch.
 
 <img alt="new repo" src="https://github.com/msu-webdev/docs/blob/main/images/new-codespaces-github.png" width="600" />
 
 3. This action should open a new tab that will launch a browser instance of Codespaces (it will look exactly like VS Code).
 
-<img alt="new repo" src="https://github.com/msu-webdev/docs/blob/main/images/new-codespaces.png" width="600" />
+<img alt="new repo" src="https://github.com/msu-webdev/docs/blob/main/images/new-codespaces.png" />
 
 ## Add, Edit, Commit, and Push
 Now that we have our repository and Codespaces instance created, it's time to add our first HTML file to our project. We'll also let Git know about this new file, so it can begin tracking the changes. _In this section we're going to use Codespaces right in the browser, but later you'll learn how to use your local VS Code environment to connect to a Codespaces instance._
