@@ -13,7 +13,7 @@ In this tutorial we're going to explore the Figma project below. We're not going
 
 | Filename  | Type | Size |
 | ------------- | ------------- | ----- |
-| [variables.fig](https://github.com/msu-webdev/tutorials/blob/main/assets/variables.fig) | Figma `.fig` | 45 KB |
+| [variables.fig](https://github.com/msu-webdev/tutorials/raw/refs/heads/main/assets/variables.fig) | Figma `.fig` | 45 KB |
 
 # Types of Variables
 
