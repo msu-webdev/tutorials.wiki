@@ -22,7 +22,7 @@ When you create a new variable in Figma, you can set a default value (just like 
 
 ## Local variable management
 
-All variables for your Figma design file can be created and managed through the _Local variables modal_. Finding this modal can be tricky if you have any objects or frames selected in the interface. Deselect any interface items by clicking on the canvas, then find the Local variables label in the right sidebar and click the Open variables icon <img alt="open local variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-modal-icon.gif">. This will bring up the variables modal and allow you to create and edit existing variables.
+All variables for your Figma design file can be created and managed through the _Local variables modal_. Finding this modal can be tricky if you have any objects or frames selected in the interface. Deselect any interface items by clicking on the canvas, then find the Local variables label in the right sidebar and click the Open variables icon <img alt="open local variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-modal-icon.png">. This will bring up the variables modal and allow you to create and edit existing variables.
 
 Take a moment to explore the Local variables modal.
 
