@@ -1,5 +1,27 @@
+# Introduction
+
 Figma Variables are a powerful tool for creating interactivity beyond simple click-flow interactions. Not all variable features are obvious, and the official documentation can be a bit lacking. There are also a few gotchas to look out for when using variants and resetting variables within flows.
 
 In this tutorial we're going to explore the Figma project below. We're not going to build this design up from scratch, rather we'll use this project to explore some of the features of Figma Variables.
 
 ![](https://github.com/msu-webdev/docs/blob/main/images/figma/figma-variables.gif)
+
+## Prerequisites
+
+* A [Figma](https://figma.com) account
+* Download and import the example Figma file (`.fig`)
+
+# Types of Variables
+
+1. **Color** - store and update a Figma color value. Great for maintaining background and object color state.
+2. **Number** - store and update a numerical value. You can use these variables to store object dimensions.
+3. **String** - store and update a string. Store names and labels for different parts of your interface.
+4. **Boolean** - store a `true` or `false` value. Booleans are great for keeping track of the state of buttons and checkboxes.
+
+When you create a new variable in Figma, you can set a default value (just like JavaScript and Python). You can then use these default values throughout your Figma design. Even if you never update or change a variable via interaction prototyping, you can use these variable defaults to save information about your project.
+
+## Local variable management
+
+All variables for your Figma design file can be created and managed through the _Local variables modal_.
+
+![](https://github.com/msu-webdev/docs/blob/main/images/figma/figma-create-local-variables.gif)
