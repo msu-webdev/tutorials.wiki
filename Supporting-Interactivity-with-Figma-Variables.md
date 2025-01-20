@@ -4,7 +4,7 @@ Figma Variables are a powerful tool for creating interactivity beyond simple cli
 
 In this tutorial we're going to explore the Figma project below. We're not going to build this design up from scratch, rather we'll use this project to explore some of the features of Figma Variables.
 
-![](https://github.com/msu-webdev/docs/blob/main/images/figma/figma-variables.gif)
+![](https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-variables.gif)
 
 ## Prerequisites
 
@@ -22,6 +22,8 @@ When you create a new variable in Figma, you can set a default value (just like 
 
 ## Local variable management
 
-All variables for your Figma design file can be created and managed through the _Local variables modal_.
+All variables for your Figma design file can be created and managed through the _Local variables modal_. Finding this modal can be tricky if you have any objects or frames selected in the interface. Deselect any interface items by clicking on the canvas, then find the Local variables label in the right sidebar and click the Open variables icon <img alt="open local variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-modal-icon.gif">. This will bring up the variables modal and allow you to create and edit existing variables.
 
-![](https://github.com/msu-webdev/docs/blob/main/images/figma/figma-create-local-variables.gif)
+Take a moment to explore the Local variables modal.
+
+![](https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-create-local-variables.gif)
