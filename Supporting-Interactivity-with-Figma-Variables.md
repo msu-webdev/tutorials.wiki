@@ -1,0 +1,1 @@
+Figma Variables are a powerful tool for creating interactivity beyond simple click-flow interactions.
