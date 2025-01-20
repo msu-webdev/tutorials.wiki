@@ -11,6 +11,10 @@ In this tutorial we're going to explore the Figma project below. We're not going
 * A [Figma](https://figma.com) account
 * Download and import the example Figma file (`.fig`)
 
+| Filename  | Type | Size |
+| ------------- | ------------- | ----- |
+| [variables.fig](https://github.com/msu-webdev/tutorials/blob/main/assets/variables.fig) | Figma `.fig` | 45 KB |
+
 # Types of Variables
 
 1. **Color** - store and update a Figma color value. Great for maintaining background and object color state. You can attach a color variable to the fill and stroke properties of objects.
