@@ -32,3 +32,17 @@ All variables for your Figma design file can be created and managed through the 
 > Take some time to explore the local variables modal. Create and edit variables to understand their affect on the prototype behavior.
 
 ![](https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-create-local-variables.gif)
+
+## Using variables in your designs
+
+Each variable type can be used in specific places throughout your Figma design. You'll know a parameter is able to be set with a variable by locating the variable icon <img alt="variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-variable-icon.png" width="16">. When you click this, you'll be presented with a list of compatible variables to use for that value. The pattern is found in the _Layout_ and _Appearance_ property inputs.
+
+You'll also find two other options for setting variables in the right sidebar interface:
+
+1. In the Fill section, clicking on the quadrant icon <img alt="variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-circle-square.png" width="16"> opens a dialog for color variables. Any color variables you have set in the Local variables modal will be available here.
+2. In the Appearance section, **right-clicking** on the eye <img alt="variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-eye.png" width="16"> will open a dialog of boolean variables. These are handy for changing the visibility state of specific objects in your design.
+
+> [!TIP]
+> Pay attention to hover states when looking for variable options on properties. The the variable icon <img alt="variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-variable-icon.png" width="16"> is sometimes hiding in plain sight and is almost always very small. You may also need to right-click menus (like the the Appearance eye <img alt="variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-eye.png" width="16">) to get variable options to appear.
+
+![](https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-setting-variables.gif)
