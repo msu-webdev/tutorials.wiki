@@ -44,3 +44,5 @@ You'll also find two other options for setting variables in the right sidebar in
 
 > [!TIP]
 > Pay attention to hover states when looking for variable options on properties. The the variable icon <img alt="variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-variable-icon.png" width="16"> is sometimes hiding in plain sight and is almost always very small. You may also need to right-click menus (like the the Appearance eye <img alt="variables" src="https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-eye.png" width="16">) to get variable options to appear.
+
+![](https://github.com/msu-webdev/tutorials/blob/main/images/figma/figma-setting-variables.gif)
