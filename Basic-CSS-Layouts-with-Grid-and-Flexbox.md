@@ -176,4 +176,39 @@ Most of the "style" for the header and navigation comes from the `header {}` rul
 
 Below the CSS for the `header`, add the following block to style the main image grid:
 
+```css
+main {
+  margin-bottom: 40px;
+}
 
+#hero h2 {
+  font-size: 6em;
+  margin: 60px 0 40px 0;
+  text-align: center;
+}
+
+#stories {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.story {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+  font-weight: bold;
+  border-radius: var(--image-border-radius);
+}
+
+.story img {
+  width: 100%;
+  border-radius: var(--image-border-radius);
+}
+
+.story:nth-child(3) {
+  grid-row: 1 / 3;
+  grid-column: 2 / 4;
+}
+```
