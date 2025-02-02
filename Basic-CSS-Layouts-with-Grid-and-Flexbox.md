@@ -306,3 +306,6 @@ main {
   border-radius: var(--image-border-radius);
 }
 ```
+![](https://github.com/msu-webdev/tutorials/blob/main/images/picsum-final.png)
+
+# Bonus: ScrollReveal.js
