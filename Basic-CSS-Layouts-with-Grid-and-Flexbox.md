@@ -10,3 +10,23 @@ Page layouts on the web have come a long way since the days of using an HTML `<t
 
 # Markup
 
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="screen.css">
+  </head>
+  <body>
+    <h1>Home</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <script src="index.js"></script>
+  </body>
+</html>
