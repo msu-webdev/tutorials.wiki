@@ -53,3 +53,18 @@ Although we're keeping the `<nav>`, we need to add some additional HTML structur
   </nav>
 </header>
 ```
+
+2. Add a `<main>` block below the `<header>` which includes the main subheading (what we're calling the hero) and the images. _Notice that we're using Lorem Picsum, an image filler service to provide stand-in images for this example_:
+
+```html
+<main>
+  <section id="hero">
+    <h2>Lorem Picsum</h2>
+  </section>
+  <section id="stories">
+    <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
+    <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
+    <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
+  </section>
+</main>
+```
