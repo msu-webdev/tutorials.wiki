@@ -62,9 +62,47 @@ Although we're keeping the `<nav>`, we need to add some additional HTML structur
     <h2>Lorem Picsum</h2>
   </section>
   <section id="stories">
-    <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
-    <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
-    <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
+    <a class="story" href="#"><img src="https://picsum.photos/1000" alt="placeholder"></a>
+    <a class="story" href="#"><img src="https://picsum.photos/1000" alt="placeholder"></a>
+    <a class="story" href="#"><img src="https://picsum.photos/1000" alt="placeholder"></a>
   </section>
 </main>
+```
+
+Your completed `index.html` file should look like this:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="screen.css">
+  </head>
+  <body>
+    <header>
+      <h1>Gallery</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Work</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <h2>Lorem Picsum</h2>
+      </section>
+      <section id="stories">
+        <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
+        <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
+        <a class="story" href="#"><img src="https://picsum.photos/1000" alt=""></a>
+      </section>
+    </main>
+  <script src="index.js"></script>
+  </body>
+</html>
 ```
