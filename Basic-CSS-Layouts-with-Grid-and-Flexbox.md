@@ -309,3 +309,19 @@ main {
 ![](https://github.com/msu-webdev/tutorials/blob/main/images/picsum-final.png)
 
 # Bonus: ScrollReveal.js
+Sometimes small animatinos can have a big impact on the overall UI. I like to use ScrollReveal when I need a little action on the page. Let's use a simple call to add some motion to the main images.
+
+Add the following inside the `<head>` of `index.html`:
+
+```html
+<script src="https://unpkg.com/scrollreveal"></script>
+```
+
+In your `index.js` file, add the following JavaScript to initiate the scroll and set some options (checkout the [API docs](https://scrollrevealjs.org/api/reveal.html) for all the different settings you can change):
+
+```js
+ScrollReveal().reveal('.story', {
+  delay: 500,
+  interval: 200
+});
+```
