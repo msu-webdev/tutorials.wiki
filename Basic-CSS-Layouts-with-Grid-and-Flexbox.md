@@ -108,7 +108,7 @@ Your completed `index.html` file should look like this:
 ```
 
 # Style
-Before we get started with specific section styling rules, let's set up some custom properties (CSS variables) for our reusable values. Add the following :root ruleset to `style.css` (or whatever the CSS file is named that's linked in the `<head>` of your HTML file):
+Before we get started with specific section styling rules, let's set up some custom properties (CSS variables) for our reusable values. Add the following :root ruleset to `screen.css` (or whatever the CSS file is named that's linked in the `<head>` of your HTML file):
 
 ```css
 :root {
@@ -193,15 +193,6 @@ main {
   gap: 20px;
 }
 
-.story {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 2em;
-  font-weight: bold;
-  border-radius: var(--image-border-radius);
-}
-
 .story img {
   width: 100%;
   border-radius: var(--image-border-radius);
@@ -224,5 +215,94 @@ Let's break down the CSS grid parts of this style. The first ruleset related to 
 ```
 
 * `display: grid` tells the browser to use CSS grid for this element and its children. This is effectively changes it from a block element to a grid element.
-* `grid-template-columns` allows us to define the column properties for our grid. The space taken up by each column is called a _track_. We can use the _fractional unit_ (`fr`) as a value here to tell the browser to create a flexible three-column grid that's evenly spaced among the tracks.
+* `grid-template-columns` allows us to define the column properties for our grid. The space taken up by each column is called a _track_. We can use the _fractional unit_ (`fr`) as a value here to tell the browser to create a flexible three-column grid that's evenly spaced among the tracks. There is a lot to unpack with this one feature alone--check out the [CSS Tricks page on this property for details](https://css-tricks.com/almanac/properties/g/grid-template-columns/#aa-flex).
 * `gap` is the space between all the individual grid areas in the layout--a grid padding.
+
+Close to the bottom of the CSS file, we one final set of CSS grid properties:
+
+```css
+.story:nth-child(3) {
+  grid-row: 1 / 3;
+  grid-column: 2 / 4;
+}
+```
+* `.story:nth-child(3)` is a CSS pseudo-class that allows us to target a specific element based on its index (order in the list). Here we are targeting the 3rd `.story` in the group of children.
+* `grid-row` specifies the row start and end line of this element. `1 / 3` you have the row start on line 1 and end on line 3 (the full height of our grid in this example).
+* `grid-column specifies the column start and end line of this element. `2 / 4` you have the column start on line 2 and end on line 4 (the full width of our grid in this example).
+
+Final `screen.css`
+
+```css
+:root {
+  --main-bg: #222;
+  --main-bg-alt: #111;
+  --main-type: #f3f3f3;
+  --main-type-alt: #aaa;
+  --image-border-radius: 20px;
+  --header-border-radius: 40px;
+}
+
+body {
+  margin: 0 20%;
+  background: var(--main-bg);
+  color: var(--main-type);
+  font-family: Helvetica, sans-serif;
+}
+
+header {
+  margin-top: 40px;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--main-bg-alt);
+  border-radius: var(--header-border-radius);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1em;
+  text-transform: uppercase;
+}
+
+nav ul {
+  padding: 0;
+  list-style-type: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: var(--main-type-alt);
+  text-decoration: none;
+}
+
+main {
+  margin-bottom: 40px;
+}
+
+#hero h2 {
+  font-size: 6em;
+  margin: 60px 0 40px 0;
+  text-align: center;
+}
+
+#stories {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.story:nth-child(3) {
+  grid-row: 1 / 3;
+  grid-column: 2 / 4;
+}
+
+.story img {
+  width: 100%;
+  border-radius: var(--image-border-radius);
+}
+```
