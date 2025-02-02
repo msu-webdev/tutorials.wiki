@@ -106,3 +106,17 @@ Your completed `index.html` file should look like this:
   </body>
 </html>
 ```
+
+# Style
+Before we get started with specific section styling rules, let's set up some custom properties (CSS variables) for our reusable values. Add the following :root ruleset to `style.css` (or whatever the CSS file is named that's linked in the `<head>` of your HTML file):
+
+```css
+:root {
+  --main-bg: #222;
+  --main-bg-alt: #111;
+  --main-type: #f3f3f3;
+  --image-border-radius: 20px;
+  --header-border-radius: 40px;
+}
+```
+
