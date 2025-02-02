@@ -115,6 +115,7 @@ Before we get started with specific section styling rules, let's set up some cus
   --main-bg: #222;
   --main-bg-alt: #111;
   --main-type: #f3f3f3;
+  --main-type-alt: #aaa;
   --image-border-radius: 20px;
   --header-border-radius: 40px;
 }
@@ -124,13 +125,13 @@ Each of these custom properties can be accessed further down in the CSS file by 
 
 ## Body and Navigation Styling
 
-Below the `:root` ruleset in your CSS file, add the following block of CSS:
+Below the `:root` ruleset in your CSS file, add the following block of CSS. Notice how we're using the `var()` keyword to insert our variable values from the `:root` ruleset. This will allow us to easily change those values at the top of our CSS file, without having to find and replace across our entire file.
 
 ```css
 body {
   margin: 0 20%;
-  background: #222;
-  color: #f3f3f3;
+  background: var(--main-bg);
+  color: var(--main-type);
   font-family: Helvetica, sans-serif;
 }
 
@@ -140,8 +141,8 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #111;
-  border-radius: 40px;
+  background: var(--main-bg-alt);
+  border-radius: var(--header-border-radius);
 }
 
 header h1 {
@@ -161,7 +162,11 @@ nav ul li {
 }
 
 nav ul li a {
-  color: #aaa;
+  color: var(--main-type-alt);
   text-decoration: none;
 }
 ```
+
+Most of the "style" for the header and navigation comes from the `header {}` rule. We use a `display: flex` to align the `h1` and `nav`--essentially combining them into a single element. This is bolstered by the cohesive background and corner radii that will match the rest of the page.
+
+## Hero Text and Image Grid
