@@ -10,6 +10,8 @@ Page layouts on the web have come a long way since the days of using an HTML `<t
 
 # Markup
 
+If you started with the [HTML boilerplate](https://github.com/msu-webdev/html-boilerplate) template, you should have an `index.html` file that looks like this:
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -30,3 +32,24 @@ Page layouts on the web have come a long way since the days of using an HTML `<t
     <script src="index.js"></script>
   </body>
 </html>
+```
+
+We're not going to be using the about.html page in this tutorial (you can just leave it alone), but we are going to be using the existing `<nav>` structure for the navigation on our page.
+
+## Add Additional Structure
+Although we're keeping the `<nav>`, we need to add some additional HTML structure around it and after it to complete the markup for the site.
+
+1. Add a `<header>` element to contain the main heading and navigation. You can also add some additional navigation links you'd like:
+```html
+<header>
+  <h1>Home</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#">Work</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+```
