@@ -169,4 +169,11 @@ nav ul li a {
 
 Most of the "style" for the header and navigation comes from the `header {}` rule. We use a `display: flex` to align the `h1` and `nav`--essentially combining them into a single element. This is bolstered by the cohesive background and corner radii that will match the rest of the page.
 
+> [!TIP]
+> Adjust the values of different CSS properties above and see what effect they have on the resulting design. Specifically, look at the `align-items` and `justify-content` properties in the `header`.
+
 ## Hero Text and Image Grid
+
+Below the CSS for the `header`, add the following block to style the main image grid:
+
+
