@@ -212,3 +212,17 @@ main {
   grid-column: 2 / 4;
 }
 ```
+
+Let's break down the CSS grid parts of this style. The first ruleset related to the grid is `#stories:`
+
+```css
+#stories {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+```
+
+* `display: grid` tells the browser to use CSS grid for this element and its children. This is effectively changes it from a block element to a grid element.
+* `grid-template-columns` allows us to define the column properties for our grid. The space taken up by each column is called a _track_. We can use the _fractional unit_ (`fr`) as a value here to tell the browser to create a flexible three-column grid that's evenly spaced among the tracks.
+* `gap` is the space between all the individual grid areas in the layout--a grid padding.
