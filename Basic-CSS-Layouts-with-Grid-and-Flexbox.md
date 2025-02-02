@@ -120,3 +120,48 @@ Before we get started with specific section styling rules, let's set up some cus
 }
 ```
 
+Each of these custom properties can be accessed further down in the CSS file by utilizing the `var()` keyword: `color: var(--main-bg);`
+
+## Body and Navigation Styling
+
+Below the `:root` ruleset in your CSS file, add the following block of CSS:
+
+```css
+body {
+  margin: 0 20%;
+  background: #222;
+  color: #f3f3f3;
+  font-family: Helvetica, sans-serif;
+}
+
+header {
+  margin-top: 40px;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111;
+  border-radius: 40px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1em;
+  text-transform: uppercase;
+}
+
+nav ul {
+  padding: 0;
+  list-style-type: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: #aaa;
+  text-decoration: none;
+}
+```
