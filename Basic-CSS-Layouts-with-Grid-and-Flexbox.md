@@ -7,6 +7,7 @@ Page layouts on the web have come a long way since the days of using an HTML `<t
 ## Prerequisites
 * A deployed copy of the [HTML boilerplate](https://github.com/msu-webdev/html-boilerplate) template
 * Optional: you can also use the [11ty Boilerplate](https://github.com/msu-webdev/11ty-boilerplate) if you want to add SSG functionality.
+* [Lorem Picsum](https://picsum.photos) (no account required)
 
 # Markup
 
