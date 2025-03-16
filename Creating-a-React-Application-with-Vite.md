@@ -14,4 +14,6 @@ React is a powerful JavaScript library for building modern front-end application
 ## Create a new React application using Vite
 1. When Codespaces is initialized, enter the following command into your Terminal prompt:
 
-`npm create vite@latest . -- --template react`
+```shell
+npm create vite@latest . -- --template react
+```
