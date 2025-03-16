@@ -20,7 +20,7 @@ npm create vite@latest . -- --template react
 
 Using the dot operator above, we're telling the command that we want the output to go into the current directory. Because our current directory already has a README file, Vite is going to ask us what we want to do:
 
-[Image of selection]
+![](https://github.com/msu-webdev/tutorials/blob/main/images/vite-ignore.png)
 
 2. Use your arrow keys to select "Ignore files and continue" and press Enter/Return. Vite will continue with the setup of the project.
 3. Install the required Node libraries (this will create the `node_modules` directory in your project):
@@ -37,3 +37,5 @@ npm run dev
 
 If everything goes right, your Codespaces project should look something like this:
 
+![](https://github.com/msu-webdev/tutorials/blob/main/images/vite-codespaces.png)
+![](https://github.com/msu-webdev/tutorials/blob/main/images/vite.png)
