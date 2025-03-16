@@ -39,3 +39,7 @@ If everything goes right, your Codespaces project should look something like thi
 
 ![](https://github.com/msu-webdev/tutorials/blob/main/images/vite-codespaces.png)
 ![](https://github.com/msu-webdev/tutorials/blob/main/images/vite.png)
+
+# Deploying to Netlify
+
+There are no special steps for deploying a Vite/React site to Netlify. Create a new site from your Github repo (as we've been doing all semester) and Netlify will automatically recognize it as a React application.
