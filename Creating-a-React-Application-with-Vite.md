@@ -17,3 +17,23 @@ React is a powerful JavaScript library for building modern front-end application
 ```shell
 npm create vite@latest . -- --template react
 ```
+
+Using the dot operator above, we're telling the command that we want the output to go into the current directory. Because our current directory already has a README file, Vite is going to ask us what we want to do:
+
+[Image of selection]
+
+2. Use your arrow keys to select "Ignore files and continue" and press Enter/Return. Vite will continue with the setup of the project.
+3. Install the required Node libraries (this will create the `node_modules` directory in your project):
+
+```shell
+npm install
+```
+
+4. Finally, start the Vite server and check that your React application is up and running:
+
+```shell
+npm run dev
+```
+
+If everything goes right, your Codespaces project should look something like this:
+
