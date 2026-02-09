@@ -23,13 +23,14 @@ Using the dot operator above, we're telling the command that we want the output 
 ![](https://github.com/msu-webdev/tutorials/blob/main/images/vite-ignore.png)
 
 2. Use your arrow keys to select "Ignore files and continue" and press Enter/Return. Vite will continue with the setup of the project.
-3. Install the required Node libraries (this will create the `node_modules` directory in your project):
+3. At this point, Vite should install the Node modules and start the server automatically (and you should be able to visit the dev site). If not, continue on to #4 and run `npm install` manually.
+4. Install the required Node libraries (this will create the `node_modules` directory in your project):
 
 ```shell
 npm install
 ```
 
-4. Finally, start the Vite server and check that your React application is up and running:
+5. Finally, start the Vite server and check that your React application is up and running:
 
 ```shell
 npm run dev
